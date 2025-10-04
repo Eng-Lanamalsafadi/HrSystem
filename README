@@ -1,0 +1,39 @@
+# HR System
+## Project Overview
+This is a simple **HR Management System** built with **plain PHP** 
+The system includes authentication, employee management, department management, attendance tracking, leave management, payroll, and a dashboard with simple reports.
+## Features
+### 1. Authentication (Login/Logout)
+- Login form with validation.
+- Incorrect login shows an error message.
+
+### 2. Employee Management
+- Add 
+- View 
+- Edit 
+- Delete 
+
+### 3. Department Management
+- Add 
+- View 
+- Assign 
+
+### 4. Attendance Management
+- Mark 
+- View 
+ 
+### 5. Leave Management
+- Employees can submit leave requests.
+- Admin can approve or reject leave requests.
+
+### 6. Payroll Management
+- Store basic salary for each employee.
+- Generate and view simple payslips.
+
+### 7. Dashboard 
+- Dashboard shows:
+  - Total employees
+  - Pending leaves
+
+
+
